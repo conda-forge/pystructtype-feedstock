@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pystructtype
-  version: 0.3.0
+  version: "0.4.1"
   python_min: 3.13
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pystructtype-${{ version }}.tar.gz
-  sha256: d29703aaeb27f6127b0ff9b6761d9932540460f30d2a1f783f447d22c126fce9
+  sha256: a1655907aeb071fb2814c5d13e924dd0ddc42baaa97bef47993ae691bbd87f15
 
 build:
   number: 0
